@@ -58,6 +58,8 @@ We want to have global state mainly managed by ScriptableObject assets, since th
 
 Global parameters are in the `GlobalParametersSO` class.
 
+Data for many objects, including fish, items, fishing zones, etc. are stored in respective `ScriptableObject`s next to their scripts.
+
 ## Utility Functions
 
 See [[Utility Functions]]

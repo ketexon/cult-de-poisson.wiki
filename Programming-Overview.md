@@ -3,6 +3,15 @@ Use C# naming conventions. Briefly: camelCase for local vars and non-public memb
 
 Name ScriptableObjects with "NameSO".
 
+## `ScriptableObject`s
+Use `ScriptableObject`s wherever you need a data structure that needs to be instantiated by hand and/or a data structure that is used across multiple classes. `ScriptableObject`s lets you modify the data structure in the editor, which is friendlier and does not require modifying code, and allows you to easily pass around the data without any code coupling.
+
+`ScriptableObject`s are preferred to static variables, since static variables require coupling. However, this is not as enforced.
+
+Another use of `ScriptableObject`s is to get a referentially unique ID. This is useful for identifying things. For example, instead of using strings to identify things, you can use a `ScriptableObject`. For example, to check if the player is holding a certain fish, compare the `FishSO` instead of the fish's name.
+
+You can also use `ScriptableObject`s to simplify components by moving non-scene parameters to the `Project` pane instead of the scene. This makes it so you can modify these settings without commiting any scene files. This is completely optional and shouldn't be overdone.
+
 # Architecture
 
 ## Items
